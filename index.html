@@ -2,34 +2,42 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Meet Akeima King. Explore learning and development projects and shop her curated Poshmark closet.">
+<meta name="description" content="Meet Akeima King. Explore her learning and development experience, portfolio demonstrations, and curated boutique.">
+<meta name="theme-color" content="#29160e">
 <title>Akeima King | Inspired Learning. Elevated Living.</title>
-<style>
-:root{color-scheme:dark;--cream:#fff8ee;--gold:#e0b65e}*{box-sizing:border-box}body{margin:0;background:#30231c;color:var(--cream);font-family:Arial,sans-serif}a{color:inherit}button,a{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid var(--gold);outline-offset:6px}.skip{position:absolute;top:-100px;left:20px;z-index:5}.skip:focus{top:10px;background:#30231c;padding:12px}header{position:relative;z-index:2;max-width:1440px;margin:auto;padding:25px 5%;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{font:clamp(28px,3.7vw,55px) Georgia,serif;text-decoration:none;white-space:nowrap}nav{display:flex;align-items:center;gap:clamp(18px,3vw,46px)}nav a{text-decoration:none;font-size:18px}nav a[aria-current]{border-bottom:2px solid var(--cream);padding-bottom:10px}.contact{border:1px solid;border-radius:30px;padding:12px 25px}.hero{max-width:1440px;margin:auto;display:grid;grid-template-columns:54% 46%;min-height:calc(100svh - 120px);align-items:center}.presenter{position:relative;align-self:stretch;min-height:650px;overflow:hidden}.presenter video{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center 25%}.intro{padding:35px 7% 80px 3%;position:relative}h1{font:italic clamp(54px,7.3vw,110px)/1.02 Georgia,serif;font-weight:normal;margin:0 0 52px}h1 span{display:block}h1 .second{margin-top:40px}.actions{display:flex;gap:20px;flex-wrap:wrap}.button{border:1px solid var(--cream);border-radius:40px;padding:17px 24px;text-decoration:none;font-size:18px;display:inline-block}.primary{background:var(--gold);color:#211b17;border-color:var(--gold)}.welcome{position:absolute;left:50%;bottom:7%;transform:translateX(-50%);background:rgba(45,32,26,.87);color:var(--cream);border:1px solid #a78b62;border-radius:55px;padding:17px 30px;display:flex;gap:22px;align-items:center;white-space:nowrap;cursor:pointer}.welcome .play{font-size:32px;color:var(--gold)}.welcome strong{font:italic 29px Georgia,serif;display:block}.welcome small{display:block;font-size:15px;margin-top:6px}.welcome[hidden]{display:none}.message{position:absolute;bottom:0;left:20px;right:20px;background:#30231c;padding:12px}.message:empty{display:none}footer{text-align:center;padding:18px;color:#d0bfae;font-size:12px}@media(max-width:800px){header{flex-wrap:wrap}nav{gap:18px;flex-wrap:wrap}nav a{font-size:14px}.contact{padding:8px 15px}.hero{grid-template-columns:1fr}.presenter{min-height:0;height:70svh;max-height:760px}.presenter video{object-fit:contain;background:#30231c}.intro{padding:35px 7% 45px;text-align:center}h1{font-size:clamp(48px,11vw,78px);margin-bottom:30px}h1 .second{margin-top:25px}.actions{justify-content:center}.button{font-size:16px}.welcome{bottom:5%}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
-</style>
+<link rel="preload" as="image" href="assets/homepage-approved.jpg"><link rel="stylesheet" href="assets/site-refresh.css">
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header><a class="brand" href="index.html">Akeima King</a><nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="work.html">Work</a><a href="https://poshmark.com/closet/afelisaking" target="_blank" rel="noopener noreferrer">Boutique</a><a href="work.html#about">About</a><a class="contact" href="mailto:AkeimaKing@gmail.com">Contact</a></nav></header>
-<main class="hero" id="main">
-<div class="presenter">
-<video id="welcome-video" poster="assets/video-poster.jpg" preload="none" playsinline controls aria-label="Akeima King’s welcome video"><source src="assets/welcome.mp4" type="video/mp4"><track kind="captions" src="assets/welcome.vtt" srclang="en" label="English" default>Your browser cannot play this video. <a href="assets/welcome.mp4">Download the welcome video</a>.</video>
-<button class="welcome" id="play-welcome" type="button" aria-controls="welcome-video"><span class="play" aria-hidden="true">▶</span><span><strong>Meet Akeima</strong><small>Play welcome · 30 sec</small></span></button>
-<p class="message" id="video-message" role="status"></p>
-</div>
-<div class="intro"><h1><span>Inspired</span><span>Learning.</span><span class="second">Elevated</span><span>Living.</span></h1><div class="actions"><a class="button primary" href="work.html">Explore My Work</a><a class="button" href="https://poshmark.com/closet/afelisaking" target="_blank" rel="noopener noreferrer">Shop the Boutique ↗</a></div></div>
-</main><footer>© 2026 Akeima King · AI-generated presenter</footer>
-<script>
-const video=document.getElementById('welcome-video');
-const playButton=document.getElementById('play-welcome');
-const message=document.getElementById('video-message');
-playButton.addEventListener('click',async()=>{
-  message.textContent='';
-  try{await video.play();playButton.hidden=true;video.focus();}
-  catch(error){message.textContent='Please use the video’s play control to start the welcome.';}
-});
-video.addEventListener('play',()=>{playButton.hidden=true;});
-video.addEventListener('ended',()=>{playButton.hidden=false;});
-video.addEventListener('error',()=>{message.textContent='The video could not load. Please refresh or try again shortly.';});
-</script>
+<body class="home-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<main id="main">
+<section class="desktop-home" aria-label="Akeima King — Inspired Learning. Elevated Living.">
+<img class="approved-home" src="assets/homepage-approved.jpg" width="1536" height="864" alt="Akeima King’s digital twin seated in a cream chair wearing burgundy in a warm architectural interior.">
+<header><a class="picture-link picture-brand" href="index.html"><span class="sr-only">Akeima King — Home</span></a><nav aria-label="Main navigation">
+<a class="picture-link nav-home" href="index.html" aria-current="page"><span class="sr-only">Home</span></a>
+<a class="picture-link nav-work" href="work.html"><span class="sr-only">Work</span></a>
+<a class="picture-link nav-boutique" href="https://poshmark.com/closet/afelisaking" target="_blank" rel="noopener noreferrer"><span class="sr-only">Boutique (opens in a new tab)</span></a>
+<a class="picture-link nav-about" href="work.html#about"><span class="sr-only">About</span></a>
+<a class="picture-link nav-contact" href="mailto:AkeimaKing@gmail.com"><span class="sr-only">Contact</span></a>
+</nav></header>
+<h1 class="sr-only">Inspired Learning. Elevated Living.</h1>
+<a class="picture-link explore-work" href="work.html"><span class="sr-only">Explore My Work</span></a>
+<a class="picture-link shop-boutique" href="https://poshmark.com/closet/afelisaking" target="_blank" rel="noopener noreferrer"><span class="sr-only">Shop the Boutique (opens in a new tab)</span></a>
+<button class="picture-link meet-akeima" type="button" data-open-welcome aria-haspopup="dialog" aria-controls="welcome-dialog"><span class="sr-only">Meet Akeima — play the 30-second welcome video</span></button>
+</section>
+<section class="mobile-home" aria-label="Welcome to Akeima King’s website">
+<header class="mobile-header"><a class="signature" href="index.html" aria-label="Akeima King — Home"><span class="signature-art" aria-hidden="true"></span></a>
+<nav class="mobile-nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="work.html">Work</a><a href="https://poshmark.com/closet/afelisaking" target="_blank" rel="noopener noreferrer">Boutique<span class="sr-only"> (opens in a new tab)</span></a><a href="work.html#about">About</a><a href="mailto:AkeimaKing@gmail.com">Contact</a></nav></header>
+<div class="mobile-portrait" role="img" aria-label="Akeima King’s digital twin seated in a cream chair wearing burgundy."></div>
+<div class="mobile-intro"><h1>Inspired Learning.<br><em>Elevated Living.</em></h1>
+<div class="mobile-actions"><a class="pill pill-primary" href="work.html">Explore My Work <span aria-hidden="true">›</span></a><a class="pill" href="https://poshmark.com/closet/afelisaking" target="_blank" rel="noopener noreferrer">Shop the Boutique <span aria-hidden="true">›</span><span class="sr-only"> (opens in a new tab)</span></a></div>
+<button class="welcome-mobile" type="button" data-open-welcome aria-haspopup="dialog" aria-controls="welcome-dialog"><span class="round-play" aria-hidden="true">▶</span><span><strong>Meet Akeima</strong><small>Play welcome · 30 sec</small></span></button>
+</div></section>
+</main>
+<footer class="home-footer">© 2026 Akeima King · AI-generated presenter</footer>
+<dialog id="welcome-dialog" class="welcome-dialog" aria-labelledby="welcome-heading">
+<div class="dialog-heading"><h2 id="welcome-heading">Meet Akeima</h2><button type="button" class="close-video" aria-label="Close welcome video">Close <span aria-hidden="true">×</span></button></div>
+<video id="welcome-video" controls playsinline preload="none" poster="assets/video-poster.jpg" aria-label="Akeima King’s welcome video"><source src="assets/welcome.mp4" type="video/mp4"><track kind="captions" src="assets/welcome.vtt" srclang="en" label="English" default>Your browser cannot play this video. <a href="assets/welcome.mp4">Download the welcome video.</a></video>
+<p id="welcome-status" role="status"></p>
+</dialog>
+<script src="assets/home.js" defer></script>
 </body></html>
